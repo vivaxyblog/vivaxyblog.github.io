@@ -3,7 +3,7 @@
  * @author vivaxy
  */
 
-var CACHE_NAME = 'cache-datetime-1793601956177';
+var CACHE_NAME = 'cache-datetime-1796272991142';
 
 // @see https://davidwalsh.name/service-worker-claim
 self.addEventListener('install', function() {
